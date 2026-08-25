@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Troy Powell - Resume</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #1e3a8a;
+      --primary-dark: #0f172a;
+      --text: #1e293b;
+      --text-muted: #475569;
+      --border: #cbd5e1;
+      --bg-accent: #f8fafc;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      color: var(--text);
+      background-color: #f1f5f9;
+      line-height: 1.45;
+      font-size: 9.5pt;
+    }
+
+    .page {
+      max-width: 8.5in;
+      margin: 20px auto;
+      background: white;
+      padding: 0.5in 0.6in;
+      box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+    }
+
+    @media print {
+      body {
+        background: transparent;
+      }
+      .page {
+        margin: 0;
+        padding: 0.4in 0.45in;
+        box-shadow: none;
+        max-width: 100%;
+      }
+      @page {
+        margin: 0.3in;
+        size: letter;
+      }
+    }
+
+    header {
+      border-bottom: 2px solid var(--primary);
+      padding-bottom: 10px;
+      margin-bottom: 12px;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 20pt;
+      font-weight: 700;
+      color: var(--primary-dark);
+      letter-spacing: -0.5px;
+      text-transform: uppercase;
+    }
+
+    .title {
+      font-size: 11pt;
+      font-weight: 600;
+      color: var(--primary);
+      margin-top: 2px;
+      margin-bottom: 6px;
+    }
+
+    .contact-info {
+      font-size: 8.5pt;
+      color: var(--text-muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    .contact-info a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    section {
+      margin-bottom: 12px;
+    }
+
+    h2 {
+      font-size: 10.5pt;
+      font-weight: 700;
+      color: var(--primary);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 2px;
+      margin-bottom: 6px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .summary-list, .job-bullets {
+      list-style-type: disc;
+      margin-left: 16px;
+    }
+
+    .summary-list li, .job-bullets li {
+      margin-bottom: 3px;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 4px 16px;
+      font-size: 8.8pt;
+    }
+
+    .skill-item strong {
+      color: var(--primary-dark);
+    }
+
+    .job {
+      margin-bottom: 10px;
+    }
+
+    .job-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 1px;
+    }
+
+    .job-title {
+      font-size: 9.8pt;
+      font-weight: 700;
+      color: var(--primary-dark);
+    }
+
+    .job-company {
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .job-meta {
+      font-size: 8.5pt;
+      font-weight: 500;
+      color: var(--text-muted);
+    }
+
+    .edu-item {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 3px;
+      font-size: 9pt;
+    }
+
+    .edu-item strong {
+      color: var(--primary-dark);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="page">
+    <header>
+      <h1>Troy Powell</h1>
+      <div class="title">Technology Executive &amp; Cloud Systems Architect</div>
+      <div class="contact-info">
+        <span>troydpowell@gmail.com</span>
+        <span>•</span>
+        <span><a href="https://troypowell.info">troypowell.info</a></span>
+        <span>•</span>
+        <span><a href="https://linkedin.com/in/troypowell">linkedin.com/in/troypowell</a></span>
+        <span>•</span>
+        <span>(512) 757-6356</span>
+        <span>•</span>
+        <span>Bluffdale, UT</span>
+      </div>
+    </header>
+
+    <section>
+      <h2>Executive Summary</h2>
+      <ul class="summary-list">
+        <li><strong>Executive &amp; Operational Leadership:</strong> Proven track record as CIO overseeing technology ecosystems and infrastructure for $125M+ AUM alongside deep hands-on background in enterprise DevOps and cloud architecture.</li>
+        <li><strong>Technical Project Delivery:</strong> Expert at bridging business strategy with technical execution, translating complex requirements into resilient, on-time infrastructure and automated pipelines.</li>
+        <li><strong>Generative AI &amp; Automation:</strong> Active practitioner integrating LLMs (Gemini, Claude, ChatGPT, Grok) for vibe coding, script automation, document intelligence, and multi-channel marketing workflows.</li>
+        <li><strong>Agile &amp; Cross-Functional Team Leadership:</strong> Experienced leading distributed engineering teams, vendor negotiations, HITRUST/security compliance, and stakeholder alignment.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Technical Skills &amp; Competencies</h2>
+      <div class="skills-grid">
+        <div class="skill-item"><strong>Generative AI &amp; LLMs:</strong> Gemini, Claude, ChatGPT, Grok, Vibe Coding, AI Workflow Automation</div>
+        <div class="skill-item"><strong>DevOps &amp; Cloud:</strong> CI/CD, Kubernetes, Docker, Terraform, Ansible, Puppet, Salt, Bamboo, GitLab</div>
+        <div class="skill-item"><strong>Scripting &amp; Programming:</strong> Python, Bash / Shell, PowerShell, JavaScript, YAML, SQL, SPL (Splunk)</div>
+        <div class="skill-item"><strong>Networking &amp; Security:</strong> Cisco IOS/ASA/Nexus/Catalyst, Hardening, Segmentation, IP Surveillance, SSL, LDAP, AD</div>
+        <div class="skill-item"><strong>Platforms &amp; Virtualization:</strong> AWS, Azure, VMware ESXi, Linux (RedHat, Debian, Ubuntu), macOS, Windows Server</div>
+        <div class="skill-item"><strong>Process &amp; Quality Control:</strong> Chemical Analysis (Titration, Viscosity), Equipment Deployment, Manufacturing QC</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Professional Experience</h2>
+
+      <div class="job">
+        <div class="job-header">
+          <div><span class="job-title">Technical Operations &amp; Engineering Consultant (Contract)</span> — <span class="job-company">Delta-V Energetics</span></div>
+          <div class="job-meta">Tremonton, UT | Jun 2026 – Aug 2026</div>
+        </div>
+        <ul class="job-bullets">
+          <li>Recertified 40 production batches of nitrocellulose by conducting precise analytical laboratory analysis (titration, viscosity, solubility testing) under strict safety protocols.</li>
+          <li>Hardened and secured site-wide network architecture; ran low-voltage data/electrical wiring and deployed facility-wide IP surveillance camera infrastructure.</li>
+          <li>Collaborated with cross-functional engineering teams to develop, fabricate, and commission specialized manufacturing equipment and chemical process workflows.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-header">
+          <div><span class="job-title">Chief Information Officer (Operating Partner)</span> — <span class="job-company">Retoro Capital Investments</span></div>
+          <div class="job-meta">Salt Lake City, UT | Nov 2022 – Aug 2026</div>
+        </div>
+        <ul class="job-bullets">
+          <li>Directed overarching technology strategy and infrastructure supporting a real estate investment firm managing $125M+ in assets under management (AUM).</li>
+          <li>Architected and deployed entire software ecosystem, investor onboarding portals, and automated CRM pipelines using GoHighLevel and custom API integrations.</li>
+          <li>Integrated generative AI tools across business operations, automating customer nurture workflows, market analysis, and multi-channel marketing campaigns.</li>
+          <li>Managed technical operations, cybersecurity governance, and digital infrastructure across multiple fund assets and property holdings.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-header">
+          <div><span class="job-title">Tour Coach Driver (Professional Sabbatical)</span> — <span class="job-company">Alaska Coach Tours</span></div>
+          <div class="job-meta">Juneau, AK | May 2025 – Sep 2025</div>
+        </div>
+        <ul class="job-bullets">
+          <li>Maintained a 100% incident-free safety record navigating 47–61 passenger (45-foot) commercial coaches through adverse weather, mountain foothills, and dense city traffic.</li>
+          <li>Conducted meticulous daily pre- and post-trip DOT mechanical and safety inspections ensuring regulatory compliance.</li>
+          <li>Delivered dynamic, highly-rated educational lectures on Alaskan history, glaciology, and Native cultural heritage to thousands of cruise passengers.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-header">
+          <div><span class="job-title">DevOps Administrator / Engineer</span> — <span class="job-company">Collective Medical Technologies (PointClickCare)</span></div>
+          <div class="job-meta">Salt Lake City, UT | Jan 2018 – Dec 2022</div>
+        </div>
+        <ul class="job-bullets">
+          <li>Accelerated deployment release cycles by over 80% (from 30–90 days down to weekly/hourly rollouts) across air-gapped, HITRUST-certified healthcare environments.</li>
+          <li>Architected and managed production Kubernetes clusters, CI/CD pipelines (Atlassian Bitbucket/Bamboo, GitLab), and automated canary release deployments.</li>
+          <li>Supported technical infrastructure integration during the company's high-profile international acquisition by PointClickCare.</li>
+          <li>Automated multi-datacenter Splunk cluster deployments using Puppet and deployed Prometheus/Grafana stacks with 24/7 on-call alerting.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-header">
+          <div><span class="job-title">Senior Systems / DevOps Engineer</span> — <span class="job-company">Anaconda Inc. (Continuum Analytics)</span></div>
+          <div class="job-meta">Austin, TX | Jun 2012 – Nov 2017</div>
+        </div>
+        <ul class="job-bullets">
+          <li>Joined as Employee #9; built and scaled entire corporate IT infrastructure, CI/CD environments, and security posture from early startup to 150+ employees.</li>
+          <li>Automated multi-OS CI/CD build grids across 100+ bare-metal and AWS virtualized instances (RedHat, Debian, Windows, macOS) using Salt, Puppet, and Ansible.</li>
+          <li>Instituted technical documentation standards, QA test harnesses, JAMF MDM deployment, and established IT support operations for internal teams and nonprofit NumFOCUS.</li>
+        </ul>
+      </div>
+
+    </section>
+
+    <section>
+      <h2>Education &amp; Credentials</h2>
+      <div class="edu-item">
+        <div><strong>BS in Information Technology</strong> — University of Phoenix</div>
+        <div class="job-meta">2007</div>
+      </div>
+      <div class="edu-item">
+        <div><strong>AAS in Electronic Engineering Technology</strong> — Brigham Young University - Idaho</div>
+        <div class="job-meta">1998</div>
+      </div>
+      <div class="edu-item">
+        <div><strong>AWS Cloud Architecture &amp; Administration</strong> — Amazon Web Services (AWS) Training</div>
+        <div class="job-meta">2017</div>
+      </div>
+      <div class="edu-item">
+        <div><strong>Commercial Driver License (CDL Class B)</strong> with Passenger &amp; Air Brakes Endorsements</div>
+        <div class="job-meta">DOT Certified</div>
+      </div>
+    </section>
+  </div>
+
+</body>
+</html>
