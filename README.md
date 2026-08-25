@@ -21,8 +21,9 @@ The site is intentionally simple and dependency-free, making it easy to maintain
 - [resume_print.html](resume_print.html) — print-optimized version of the resume
 - [assets](assets) — CSS, images, fonts, and other front-end files
 - [CNAME](CNAME) — custom domain configuration for troypowell.info
+- [robots.txt](robots.txt) — crawler guidance and sitemap location
+- [sitemap.xml](sitemap.xml) — sitemap for the public landing page
 - [ResumeTroyPowell.pdf](ResumeTroyPowell.pdf) — downloadable resume PDF
-- [ResumeTroyPowell2025.pdf](ResumeTroyPowell2025.pdf) — alternate resume version
 - [ReadMe.txt](ReadMe.txt) — legacy project notes
 
 ## Features

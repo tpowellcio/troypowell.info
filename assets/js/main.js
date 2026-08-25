@@ -2,7 +2,7 @@ jQuery(document).ready(function($) {
 
     var contactValues = {
         email: ['t','r','o','y','d','p','o','w','e','l','l','@','g','m','a','i','l','.','c','o','m'].join(''),
-        phone: ['5','1','2','7','5','5','6','3','5','4'].join('')
+        phone: ['5','1','2','7','5','7','6','3','5','6'].join('')
     };
 
     $('.contact-reveal, .print-contact-reveal').on('click', function(e) {
