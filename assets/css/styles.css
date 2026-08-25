@@ -163,6 +163,36 @@ p {
 .sidebar-wrapper .contact-list li:last-child {
   margin-bottom: 0;
 }
+.sidebar-wrapper .contact-list .contact-reveal,
+.sidebar-wrapper .contact-list .print-contact-reveal {
+  appearance: none;
+  -webkit-appearance: none;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 999px;
+  color: #fff;
+  cursor: pointer;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1;
+  padding: 6px 12px;
+  transition: background-color 0.2s ease-in-out, border-color 0.2s ease-in-out, transform 0.2s ease-in-out;
+}
+.sidebar-wrapper .contact-list .contact-value {
+  color: #fff;
+  font-size: 12px;
+  font-weight: 600;
+}
+.sidebar-wrapper .contact-list .contact-reveal:hover,
+.sidebar-wrapper .contact-list .contact-reveal:focus,
+.sidebar-wrapper .contact-list .print-contact-reveal:hover,
+.sidebar-wrapper .contact-list .print-contact-reveal:focus {
+  background: rgba(255, 255, 255, 0.2);
+  border-color: rgba(255, 255, 255, 0.75);
+  transform: translateY(-1px);
+  outline: none;
+}
 .sidebar-wrapper .contact-list .email .fa {
   font-size: 14px;
 }

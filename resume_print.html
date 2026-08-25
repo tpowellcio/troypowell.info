@@ -90,6 +90,36 @@
       text-decoration: none;
     }
 
+    .print-contact-value {
+      display: none;
+    }
+
+    @media print {
+      body {
+        background: transparent;
+      }
+      .page {
+        margin: 0;
+        padding: 0.28in 0.35in;
+        box-shadow: none;
+        max-width: 100%;
+      }
+      @page {
+        margin: 0.25in;
+        size: letter;
+      }
+
+      .print-contact-reveal {
+        display: none;
+      }
+
+      .print-contact-value {
+        display: inline;
+        color: var(--primary-dark);
+        font-weight: 600;
+      }
+    }
+
     section {
       margin-bottom: 6px;
     }
@@ -172,13 +202,19 @@
       <h1>Troy Powell</h1>
       <div class="title">Technology Executive &amp; Cloud Systems Architect</div>
       <div class="contact-info">
-        <span>troydpowell@gmail.com</span>
+        <span>
+          <button type="button" class="print-contact-reveal" data-contact-type="email">Show email</button>
+          <span class="print-contact-value print-email">Email</span>
+        </span>
         <span>•</span>
         <span><a href="https://troypowell.info">troypowell.info</a></span>
         <span>•</span>
         <span><a href="https://linkedin.com/in/troypowell">linkedin.com/in/troypowell</a></span>
         <span>•</span>
-        <span>(512) 757-6356</span>
+        <span>
+          <button type="button" class="print-contact-reveal" data-contact-type="phone">Show phone</button>
+          <span class="print-contact-value print-phone">Phone</span>
+        </span>
         <span>•</span>
         <span>Bluffdale, UT</span>
       </div>
@@ -280,5 +316,8 @@
     </section>
   </div>
 
+  <script type="text/javascript" src="assets/plugins/jquery-1.11.3.min.js"></script>
+  <script type="text/javascript" src="assets/plugins/bootstrap/js/bootstrap.min.js"></script>
+  <script type="text/javascript" src="assets/js/main.js"></script>
 </body>
 </html>
