@@ -56,6 +56,18 @@ Then open:
 http://localhost:8000
 ```
 
+### Generate the PDF
+
+The downloadable PDF can be regenerated from [resume_print.html](resume_print.html) with the standalone Playwright utility:
+
+```bash
+npm install
+npx playwright install chromium
+npm run generate-pdf
+```
+
+This keeps the HTML print view and downloadable PDF aligned.
+
 ## Customization
 
 To update the resume content or branding:
